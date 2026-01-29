@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.logo-sobre {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    margin-bottom: -20px; /* aproxima do Sobre Nós */
+}
+
+.logo-sobre img {
+    width: 180px;          /* tamanho ideal */
+    max-width: 80%;
+    height: auto;
+    object-fit: contain;
+}
+/* GERAL */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #000;
+    color: #fff;
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+    padding: 30px 10px;
+    background: linear-gradient(90deg, #000, #111);
+}
+
+.header h1 {
+    color: #FFD700;
+}
+
+/* NAV */
+.nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px;
+    border-bottom: 1px solid #222;
+}
+
+.nav a {
+    color: #FFD700;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* BANNER */
+.banner img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+    display: block;
+}
+
+/* SECTION */
+.section {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section h2 {
+    color: #FFD700;
+    margin-bottom: 20px;
+}
+
+/* CARDÁPIO LAYOUT */
+.cardapio-layout {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.cardapio-conteudo {
+    flex: 1;
+}
+
+.cardapio-banner {
+    flex: 1;
+}
+
+.cardapio-banner img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+/* CARD PRATO */
+.card {
+    background-color: #111;
+    border: 1px solid #222;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.card-prato {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.card-prato img {
+    width: 130px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.info-prato h3 {
+    color: #fff;
+}
+
+.info-prato p {
+    color: #ccc;
+    margin: 5px 0;
+}
+
+.info-prato span {
+    color: #FFD700;
+    font-weight: bold;
+}
+
+/* WHATSAPP */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25D366;
+    color: #fff;
+    font-size: 28px;
+    padding: 12px 16px;
+    border-radius: 50%;
+    text-decoration: none;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #FFD700;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    .cardapio-layout {
+        flex-direction: column;
+    }
+
+    .card-prato {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .card-prato img {
+        width: 100%;
+        height: auto;
+    }
+}
